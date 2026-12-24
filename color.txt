@@ -7,4 +7,8 @@ blue color
 green 
 gray
 
+
 rose
+
+purple
+
