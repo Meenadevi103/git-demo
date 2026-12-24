@@ -13,3 +13,4 @@ rose
 purple
 
 pink
+indigo
