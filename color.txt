@@ -3,3 +3,6 @@ yellow
 black
 white
 blue color
+
+green 
+gray
