@@ -1,2 +1,5 @@
 red
-
+yellow
+black
+white
+blue color
